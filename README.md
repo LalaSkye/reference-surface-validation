@@ -6,9 +6,14 @@ Minimum structural evidence validation for reference structures. Inspection arte
 
 > A system can correctly enforce the wrong surface.
 
+A passing receipt does not mean the reference structure is correct.
+It means the reference structure is structurally eligible for inspection under v0.1 gates.
+
+v0.1 tests structural eligibility, not truth.
+
 ## What This Is
 
-This repository tests whether a reference structure carries minimum evidence of:
+This repository tests whether a reference structure carries minimum structural signals required before it should be treated as eligible for enforcement:
 
 - external maintenance
 - external review
